@@ -39,5 +39,3 @@ A business sales database with AI-based analytics, built with MySQL, Python and 
 4. Run `python ml_script.py`
 5. Run the dashboard file
 
-## Team
-Group project, BS AI, University of Sargodha
